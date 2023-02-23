@@ -74,7 +74,7 @@
   },
   "devDependencies": {},
   "scripts": {
-    "build-css": "tailwindcss src/"
+    "build-css": "node init && tailwindcss src/"
   },
   "keywords": [],
   "author": "",
